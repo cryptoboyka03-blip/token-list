@@ -1,0 +1,14 @@
+{
+  "chainId": 101,
+  "address": "CLRQVjLHb33qT7xyA4oEDKTS3dss7nWrNqYCs5ixpump",
+  "symbol": "VALENTINE",
+  "name": "Valentine’s Day",
+  "decimals": 6,
+  "logoURI": "https://raw.githubusercontent.com/cryptoboyka03-blip/valentine-assets/main/logo.png",
+  "tags": ["memecoin"],
+  "extensions": {
+    "website": "https://www.valentinesdaysol.club",
+    "twitter": "https://x.com/valentinesolx",
+    "telegram": "https://t.me/ValentinesSolana"
+  }
+}
